@@ -1,0 +1,39 @@
+---
+title: "IEWSClient.ExportItems"
+second_title: "Aspose.Email for .NET API Reference"
+description: "IEWSClient method. Exports the specified items from mailbox"
+type: docs
+url: "/net/aspose.email.clients.exchange.webservice/iewsclient/exportitems/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.exchange.webservice/iewsclient/exportitems/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T05:58:33+00:00"
+---
+## IEWSClient.ExportItems method {#iewsclientexportitems-method}
+
+Exports the specified items from mailbox
+
+```csharp
+public ExchangeStreamedItem[] ExportItems(params string[] itemIds)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| itemIds | String[] | Ids of itmes to be exported |
+
+### Return Value {#return-value}
+
+An array of [`ExchangeStreamedItem`](../../exchangestreameditem/)
+
+### Exceptions {#exceptions}
+
+| exception | condition |
+| --- | --- |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *itemIds* is `null` |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *itemIds* is `empty` |
+
+### See Also {#see-also}
+
+* class [ExchangeStreamedItem](../../exchangestreameditem/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)

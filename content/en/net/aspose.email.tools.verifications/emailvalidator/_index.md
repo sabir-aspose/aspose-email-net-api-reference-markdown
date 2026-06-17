@@ -1,0 +1,50 @@
+---
+title: "Class EmailValidator"
+second_title: "Aspose.Email for .NET API Reference"
+description: "Aspose.Email.Tools.Verifications.EmailValidator class. EmailValidator class provides the capability to validate email addresses"
+type: docs
+url: "/net/aspose.email.tools.verifications/emailvalidator/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.tools.verifications/emailvalidator/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:50:08+00:00"
+---
+## EmailValidator class {#emailvalidator-class}
+
+EmailValidator class provides the capability to validate e-mail addresses.
+
+```csharp
+public sealed class EmailValidator
+```
+
+## Constructors {#constructors}
+
+| Name | Description |
+| --- | --- |
+| [EmailValidator](emailvalidator/)() | Create an instance of EmailValidator. |
+
+## Properties {#properties}
+
+| Name | Description |
+| --- | --- |
+| [DnsServers](../../aspose.email.tools.verifications/emailvalidator/dnsservers/) { get; set; } | Gets or sets the Dns server list to use in the email validation. |
+| [Timeout](../../aspose.email.tools.verifications/emailvalidator/timeout/) { get; set; } | Gets or sets the length of time (in milliseconds) until the request times out. |
+
+## Methods {#methods}
+
+| Name | Description |
+| --- | --- |
+| [Validate](../../aspose.email.tools.verifications/emailvalidator/validate/#validate_1)(string, out ValidationResult) | Validate email address, with the MailServer validation policy. |
+| [Validate](../../aspose.email.tools.verifications/emailvalidator/validate/#validate)(string, ValidationPolicy, out ValidationResult) | Validating the email address |
+
+## Events {#events}
+
+| Name | Description |
+| --- | --- |
+| event [DomainValidating](../../aspose.email.tools.verifications/emailvalidator/domainvalidating/) | This event occurs when validating the domain of an email addresss. |
+| event [MailServerValidating](../../aspose.email.tools.verifications/emailvalidator/mailservervalidating/) | This event occurs when validating an email addresss on its mail server. |
+| event [SyntaxValidating](../../aspose.email.tools.verifications/emailvalidator/syntaxvalidating/) | This event occurs when validating the syntax of an email addresss. |
+
+### See Also {#see-also}
+
+* namespace [Aspose.Email.Tools.Verifications](../../aspose.email.tools.verifications/)
+* assembly [Aspose.Email](../../)

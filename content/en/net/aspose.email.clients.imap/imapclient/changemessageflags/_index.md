@@ -1,0 +1,695 @@
+---
+title: "ImapClient.ChangeMessageFlags"
+second_title: "Aspose.Email for .NET API Reference"
+description: "ImapClient method. Changes the flags of the message"
+type: docs
+url: "/net/aspose.email.clients.imap/imapclient/changemessageflags/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.imap/imapclient/changemessageflags/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:12:59+00:00"
+---
+## ChangeMessageFlags(string, ImapMessageFlags) {#changemessageflags_24}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(string uniqueId, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uniqueId | String | The uid of the message |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(int, ImapMessageFlags) {#changemessageflags_14}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(int sequenceNumber, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sequenceNumber | Int32 | The sequence number of the message |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-1}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, string, ImapMessageFlags) {#changemessageflags_10}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, string uniqueId, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| uniqueId | String | The uid of the message |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-2}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, int, ImapMessageFlags) {#changemessageflags}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, int sequenceNumber, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| sequenceNumber | Int32 | The sequence number of the message |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-3}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(string, ImapMessageFlags, long) {#changemessageflags_25}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(string uniqueId, ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uniqueId | String | The uid of the message |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-4}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(int, ImapMessageFlags, long) {#changemessageflags_15}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(int sequenceNumber, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sequenceNumber | Int32 | The sequence number of the message |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-5}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, string, ImapMessageFlags, long) {#changemessageflags_11}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, string uniqueId, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| uniqueId | String | The uid of the message |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-6}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, int, ImapMessageFlags, long) {#changemessageflags_1}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, int sequenceNumber, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| sequenceNumber | Int32 | The sequence number of the message |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-7}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(string, string, ImapMessageFlags) {#changemessageflags_26}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(string startUid, string endUid, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startUid | String | The starting UID of a message list |
+| endUid | String | The ending UID of a message list |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-8}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(int, int, ImapMessageFlags) {#changemessageflags_16}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(int startSequence, int endSequence, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startSequence | Int32 | The starting sequence number of a message list |
+| endSequence | Int32 | The ending sequence number of a message list |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-9}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, string, string, ImapMessageFlags) {#changemessageflags_12}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, string startUid, string endUid, 
+    ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| startUid | String | The starting UID of a message list |
+| endUid | String | The ending UID of a message list |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-10}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, int, int, ImapMessageFlags) {#changemessageflags_2}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, int startSequence, int endSequence, 
+    ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| startSequence | Int32 | The starting sequence number of a message list |
+| endSequence | Int32 | The ending sequence number of a message list |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-11}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(string, string, ImapMessageFlags, long) {#changemessageflags_27}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(string startUid, string endUid, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startUid | String | The starting UID of a message list |
+| endUid | String | The ending UID of a message list |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-12}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(int, int, ImapMessageFlags, long) {#changemessageflags_17}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(int startSequence, int endSequence, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startSequence | Int32 | The starting sequence number of a message list |
+| endSequence | Int32 | The ending sequence number of a message list |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-13}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, string, string, ImapMessageFlags, long) {#changemessageflags_13}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, string startUid, string endUid, 
+    ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| startUid | String | The starting UID of a message list |
+| endUid | String | The ending UID of a message list |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-14}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, int, int, ImapMessageFlags, long) {#changemessageflags_3}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, int startSequence, int endSequence, 
+    ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| startSequence | Int32 | The starting sequence number of a message list |
+| endSequence | Int32 | The ending sequence number of a message list |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-15}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<string>, ImapMessageFlags) {#changemessageflags_22}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<string> uidSet, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uidSet | IEnumerable`1 | The set of UID for messages |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-16}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<int>, ImapMessageFlags) {#changemessageflags_20}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<int> sequenceSet, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sequenceSet | IEnumerable`1 | The set of sequence numbers for messages |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-17}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<string>, ImapMessageFlags) {#changemessageflags_8}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<string> uidSet, 
+    ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| uidSet | IEnumerable`1 | The set of UID for messages |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-18}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<int>, ImapMessageFlags) {#changemessageflags_6}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<int> sequenceSet, 
+    ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| sequenceSet | IEnumerable`1 | The set of sequence numbers for messages |
+| flags | ImapMessageFlags | The flags to be removed |
+
+### See Also {#see-also-19}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<string>, ImapMessageFlags, long) {#changemessageflags_23}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<string> uidSet, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uidSet | IEnumerable`1 | The set of UID for messages |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-20}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<int>, ImapMessageFlags, long) {#changemessageflags_21}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<int> sequenceSet, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sequenceSet | IEnumerable`1 | The set of sequence numbers for messages |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-21}
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<string>, ImapMessageFlags, long) {#changemessageflags_9}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<string> uidSet, 
+    ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| uidSet | IEnumerable`1 | The set of UID for messages |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-22}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<int>, ImapMessageFlags, long) {#changemessageflags_7}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<int> sequenceSet, 
+    ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| sequenceSet | IEnumerable`1 | The set of sequence numbers for messages |
+| flags | ImapMessageFlags | The flags to be removed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-23}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<ImapMessageInfo>, ImapMessageFlags) {#changemessageflags_18}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| messageInfoSet | IEnumerable`1 | The set of ImapMessageInfo |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-24}
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<ImapMessageInfo>, ImapMessageFlags) {#changemessageflags_4}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
+    ImapMessageFlags flags)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| messageInfoSet | IEnumerable`1 | The set of ImapMessageInfo |
+| flags | ImapMessageFlags | The flags to be changed |
+
+### See Also {#see-also-25}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IEnumerable<ImapMessageInfo>, ImapMessageFlags, long) {#changemessageflags_19}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags, 
+    long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| messageInfoSet | IEnumerable`1 | The set of ImapMessageInfo |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-26}
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ChangeMessageFlags(IConnection, IEnumerable<ImapMessageInfo>, ImapMessageFlags, long) {#changemessageflags_5}
+
+Changes the flags of the message
+
+```csharp
+public void ChangeMessageFlags(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
+    ImapMessageFlags flags, long modificationSequence)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | IConnection | Connection to a server |
+| messageInfoSet | IEnumerable`1 | The set of ImapMessageInfo |
+| flags | ImapMessageFlags | The flags to be changed |
+| modificationSequence | Int64 | Modification sequence. Please, read more [https://tools.ietf.org/html/rfc7162](https://tools.ietf.org/html/rfc7162) |
+
+### See Also {#see-also-27}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)

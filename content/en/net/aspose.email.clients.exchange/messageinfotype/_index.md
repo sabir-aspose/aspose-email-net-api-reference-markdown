@@ -1,0 +1,33 @@
+---
+title: "Enum MessageInfoType"
+second_title: "Aspose.Email for .NET API Reference"
+description: "Aspose.Email.Clients.Exchange.MessageInfoType enum. Enumerates the message types"
+type: docs
+url: "/net/aspose.email.clients.exchange/messageinfotype/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.exchange/messageinfotype/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:04:41+00:00"
+---
+## MessageInfoType enumeration {#messageinfotype-enumeration}
+
+Enumerates the message types.
+
+```csharp
+public enum MessageInfoType
+```
+
+### Values {#values}
+
+| Name | Value | Description |
+| --- | --- | --- |
+| None | `0` | Undefined type. |
+| MailMessage | `1` | This value represents the E-mail messages type (IPM.Note class ID). |
+| Appointment | `2` | This value represents the Appointments type (IPM.Appointment class ID). |
+| Task | `3` | This value represents the Tasks type (IPM.Task class ID). |
+| Post | `4` | This value represents the Posting notes type (IPM.Post class ID). |
+| Contact | `5` | This value represents the Contacts type (IPM.Contact class ID). |
+
+### See Also {#see-also}
+
+* namespace [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange/)
+* assembly [Aspose.Email](../../)

@@ -1,0 +1,35 @@
+---
+title: "IAsyncEwsClient.CreateAppointmentAsync"
+second_title: "Aspose.Email for .NET API Reference"
+description: "IAsyncEwsClient method. Creates appointment"
+type: docs
+url: "/net/aspose.email.clients.exchange.webservice/iasyncewsclient/createappointmentasync/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.exchange.webservice/iasyncewsclient/createappointmentasync/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T05:56:53+00:00"
+---
+## IAsyncEwsClient.CreateAppointmentAsync method {#iasyncewsclientcreateappointmentasync-method}
+
+Creates appointment.
+
+```csharp
+public Task<string> CreateAppointmentAsync(Appointment appointment, string folderUri = null, 
+    CancellationToken cancellationToken = default)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| appointment | Appointment | Calendar appointment. |
+| folderUri | String | An uri of appointments parent folder. |
+| cancellationToken | CancellationToken | The cancellation token. |
+
+### Return Value {#return-value}
+
+Returns appointment UID
+
+### See Also {#see-also}
+
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IAsyncEwsClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iasyncewsclient/)
+* assembly [Aspose.Email](../../../)

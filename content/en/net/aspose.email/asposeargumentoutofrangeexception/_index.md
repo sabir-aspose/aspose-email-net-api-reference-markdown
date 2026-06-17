@@ -1,0 +1,49 @@
+---
+title: "Class AsposeArgumentOutOfRangeException"
+second_title: "Aspose.Email for .NET API Reference"
+description: "Aspose.Email.AsposeArgumentOutOfRangeException class. The exception that is thrown when one of the arguments provided to a method is out of range"
+type: docs
+url: "/net/aspose.email/asposeargumentoutofrangeexception/"
+source_url: "https://reference.aspose.com/email/net/aspose.email/asposeargumentoutofrangeexception/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:51:34+00:00"
+---
+## AsposeArgumentOutOfRangeException class {#asposeargumentoutofrangeexception-class}
+
+The exception that is thrown when one of the arguments provided to a method is out of range.
+
+```csharp
+public class AsposeArgumentOutOfRangeException : AsposeException
+```
+
+## Constructors {#constructors}
+
+| Name | Description |
+| --- | --- |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor)() | Initializes a new instance of the `AsposeArgumentOutOfRangeException` class. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_1)(Exception) | Initializes a new instance of the `AsposeArgumentOutOfRangeException` class with a reference to the inner exception that is the cause of this exception. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_2)(string) | Initializes a new instance of the `AsposeArgumentOutOfRangeException` class with a specified error message. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_4)(string, Exception) | Initializes a new instance of the `AsposeArgumentOutOfRangeException` class with a specified error message and a reference to the inner exception that is the cause of this exception. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_3)(string, int) |  |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_5)(string, params object[]) | Initializes a new instance of the `AsposeArgumentOutOfRangeException` class with a specified error message. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_6)(string, string) |  |
+
+## Properties {#properties}
+
+| Name | Description |
+| --- | --- |
+| [ErrorDetails](../../aspose.email/asposeexception/errordetails/) { get; } | Gets extra information aboout error |
+| override [Message](../../aspose.email/asposeargumentoutofrangeexception/message/) { get; } | Gets a message that describes the current exception. |
+| virtual [ParamName](../../aspose.email/asposeargumentoutofrangeexception/paramname/) { get; } | Parameter name |
+
+## Methods {#methods}
+
+| Name | Description |
+| --- | --- |
+| override [ToString](../../aspose.email/asposeexception/tostring/)() | Returns a string that represents the current object. |
+
+### See Also {#see-also}
+
+* class [AsposeException](../asposeexception/)
+* namespace [Aspose.Email](../../aspose.email/)
+* assembly [Aspose.Email](../../)

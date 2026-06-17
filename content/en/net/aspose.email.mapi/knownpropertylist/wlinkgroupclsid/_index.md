@@ -1,0 +1,24 @@
+---
+title: "KnownPropertyList.WlinkGroupClsid"
+second_title: "Aspose.Email for .NET API Reference"
+description: "KnownPropertyList field. Specifies the value of the PidTagWlinkGroupHeaderID property section 2.1060 of the group header associated with the shortcut. Area Configuration Canonical name PidTagWlinkGroupClsid Alternate names PR_WLINK_GROUP_CLSID"
+type: docs
+url: "/net/aspose.email.mapi/knownpropertylist/wlinkgroupclsid/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/knownpropertylist/wlinkgroupclsid/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T07:49:46+00:00"
+---
+## KnownPropertyList.WlinkGroupClsid field {#knownpropertylistwlinkgroupclsid-field}
+
+Specifies the value of the PidTagWlinkGroupHeaderID property (section 2.1060) of the group header associated with the shortcut. Area: Configuration Canonical name: PidTagWlinkGroupClsid Alternate names: PR_WLINK_GROUP_CLSID
+
+```csharp
+public static readonly PidTagPropertyDescriptor WlinkGroupClsid;
+```
+
+### See Also {#see-also}
+
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [KnownPropertyList](../)
+* namespace [Aspose.Email.Mapi](../../knownpropertylist/)
+* assembly [Aspose.Email](../../../)

@@ -1,0 +1,26 @@
+---
+title: "ExtendedCalendar.NotificationSettings"
+second_title: "Aspose.Email for .NET API Reference"
+description: "ExtendedCalendar property. The notifications that the authenticated user is receiving for this calendar"
+type: docs
+url: "/net/aspose.email.clients.google/extendedcalendar/notificationsettings/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.google/extendedcalendar/notificationsettings/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:06:11+00:00"
+---
+## ExtendedCalendar.NotificationSettings property {#extendedcalendarnotificationsettings-property}
+
+The notifications that the authenticated user is receiving for this calendar.
+
+```csharp
+public virtual KeyValuePair<NotificationType, NotificationMethod>[] 
+    NotificationSettings { get; set; }
+```
+
+### See Also {#see-also}
+
+* enum [NotificationType](../../notificationtype/)
+* enum [NotificationMethod](../../notificationmethod/)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)

@@ -1,0 +1,21 @@
+---
+title: "MapiPropertyTag.PR_OVERALL_AGE_LIMIT"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiPropertyTag field."
+type: docs
+url: "/net/aspose.email.mapi/mapipropertytag/pr_overall_age_limit/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapipropertytag/pr_overall_age_limit/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T08:17:04+00:00"
+---
+## MapiPropertyTag.PR_OVERALL_AGE_LIMIT field {#mapipropertytagpr_overall_age_limit-field}
+
+```csharp
+public static readonly long PR_OVERALL_AGE_LIMIT;
+```
+
+### See Also {#see-also}
+
+* class [MapiPropertyTag](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertytag/)
+* assembly [Aspose.Email](../../../)

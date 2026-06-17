@@ -1,0 +1,21 @@
+---
+title: "MapiPropertyTag.PR_PERSONAL_HOME_PAGE_W"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiPropertyTag field."
+type: docs
+url: "/net/aspose.email.mapi/mapipropertytag/pr_personal_home_page_w/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapipropertytag/pr_personal_home_page_w/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T08:17:24+00:00"
+---
+## MapiPropertyTag.PR_PERSONAL_HOME_PAGE_W field {#mapipropertytagpr_personal_home_page_w-field}
+
+```csharp
+public static readonly long PR_PERSONAL_HOME_PAGE_W;
+```
+
+### See Also {#see-also}
+
+* class [MapiPropertyTag](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertytag/)
+* assembly [Aspose.Email](../../../)

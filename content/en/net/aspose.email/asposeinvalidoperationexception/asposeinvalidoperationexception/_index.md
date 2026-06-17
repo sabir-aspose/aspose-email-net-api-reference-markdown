@@ -1,0 +1,99 @@
+---
+title: "AsposeInvalidOperationException.AsposeInvalidOperationException"
+second_title: "Aspose.Email for .NET API Reference"
+description: "AsposeInvalidOperationException constructor. Initializes a new instance of the AsposeInvalidOperationException class"
+type: docs
+url: "/net/aspose.email/asposeinvalidoperationexception/asposeinvalidoperationexception/"
+source_url: "https://reference.aspose.com/email/net/aspose.email/asposeinvalidoperationexception/asposeinvalidoperationexception/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:51:49+00:00"
+---
+## AsposeInvalidOperationException() {#constructor}
+
+Initializes a new instance of the [`AsposeInvalidOperationException`](../) class.
+
+```csharp
+public AsposeInvalidOperationException()
+```
+
+### See Also {#see-also}
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## AsposeInvalidOperationException(string) {#constructor_1}
+
+Initializes a new instance of the [`AsposeInvalidOperationException`](../) class with a specified error message.
+
+```csharp
+public AsposeInvalidOperationException(string message)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| message | String | A message that describes the error. |
+
+### See Also {#see-also-1}
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## AsposeInvalidOperationException(string, string) {#constructor_4}
+
+```csharp
+public AsposeInvalidOperationException(string format, string parameter)
+```
+
+### See Also {#see-also-2}
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## AsposeInvalidOperationException(string, params object[]) {#constructor_3}
+
+Initializes a new instance of the [`AsposeInvalidOperationException`](../) class with a specified error message.
+
+```csharp
+public AsposeInvalidOperationException(string format, params object[] parameters)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| format | String | Message format |
+| parameters | Object[] | Format parameters |
+
+### See Also {#see-also-3}
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## AsposeInvalidOperationException(string, Exception) {#constructor_2}
+
+Initializes a new instance of the [`AsposeInvalidOperationException`](../) class with a specified error message.
+
+```csharp
+public AsposeInvalidOperationException(string message, Exception inner)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| message | String | A message that describes the error. |
+| inner | Exception | The exception causing the current exception. |
+
+### See Also {#see-also-4}
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)

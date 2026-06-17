@@ -1,0 +1,23 @@
+---
+title: "PhoneNumberCategory.HomeFax"
+second_title: "Aspose.Email for .NET API Reference"
+description: "PhoneNumberCategory property. Home fax number"
+type: docs
+url: "/net/aspose.email.personalinfo/phonenumbercategory/homefax/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.personalinfo/phonenumbercategory/homefax/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:41:26+00:00"
+---
+## PhoneNumberCategory.HomeFax property {#phonenumbercategoryhomefax-property}
+
+Home fax number
+
+```csharp
+public static PhoneNumberCategory HomeFax { get; }
+```
+
+### See Also {#see-also}
+
+* class [PhoneNumberCategory](../)
+* namespace [Aspose.Email.PersonalInfo](../../phonenumbercategory/)
+* assembly [Aspose.Email](../../../)

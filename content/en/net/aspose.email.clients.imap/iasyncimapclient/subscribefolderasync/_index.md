@@ -1,0 +1,31 @@
+---
+title: "IAsyncImapClient.SubscribeFolderAsync"
+second_title: "Aspose.Email for .NET API Reference"
+description: "IAsyncImapClient method. Sent the SUBSCRIBE command that adds the specified mailbox name to the servers set of active mailboxes"
+type: docs
+url: "/net/aspose.email.clients.imap/iasyncimapclient/subscribefolderasync/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.clients.imap/iasyncimapclient/subscribefolderasync/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:12:40+00:00"
+---
+## IAsyncImapClient.SubscribeFolderAsync method {#iasyncimapclientsubscribefolderasync-method}
+
+Sent the SUBSCRIBE command that adds the specified mailbox name to the server’s set of “active” mailboxes.
+
+```csharp
+public Task SubscribeFolderAsync(string folderName, IConnection connection = null, 
+    CancellationToken token = default)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connection | String | Connection to a server |
+| folderName | IConnection | Name of the folder |
+| token | CancellationToken | Propagates notification that operations should be canceled. |
+
+### See Also {#see-also}
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* interface [IAsyncImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../iasyncimapclient/)
+* assembly [Aspose.Email](../../../)

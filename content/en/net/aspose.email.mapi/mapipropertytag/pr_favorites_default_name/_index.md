@@ -1,0 +1,21 @@
+---
+title: "MapiPropertyTag.PR_FAVORITES_DEFAULT_NAME"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiPropertyTag field."
+type: docs
+url: "/net/aspose.email.mapi/mapipropertytag/pr_favorites_default_name/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapipropertytag/pr_favorites_default_name/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T08:10:04+00:00"
+---
+## MapiPropertyTag.PR_FAVORITES_DEFAULT_NAME field {#mapipropertytagpr_favorites_default_name-field}
+
+```csharp
+public static readonly long PR_FAVORITES_DEFAULT_NAME;
+```
+
+### See Also {#see-also}
+
+* class [MapiPropertyTag](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertytag/)
+* assembly [Aspose.Email](../../../)

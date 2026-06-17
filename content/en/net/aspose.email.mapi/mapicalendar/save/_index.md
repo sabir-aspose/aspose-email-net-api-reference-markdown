@@ -1,0 +1,178 @@
+---
+title: "MapiCalendar.Save"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiCalendar method. Saves calendar object to the file with specified format using te default save options"
+type: docs
+url: "/net/aspose.email.mapi/mapicalendar/save/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapicalendar/save/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:24:52+00:00"
+---
+## Save(string, MapiCalendarSaveOptions) {#save_5}
+
+Saves calendar object to the file with specified format using te default save options
+
+```csharp
+public void Save(string filePath, MapiCalendarSaveOptions saveOptions)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | A file path |
+| saveOptions | MapiCalendarSaveOptions | A save options |
+
+### Exceptions {#exceptions}
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | *filePath* is `null` or `empty` |
+| NotSupportedException | the specified save options are not supported |
+
+### See Also {#see-also}
+
+* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Save(Stream, MapiCalendarSaveOptions) {#save_2}
+
+Saves calendar to the stream with specified save options
+
+```csharp
+public void Save(Stream stream, MapiCalendarSaveOptions saveOptions)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | A stream to save to |
+| saveOptions | MapiCalendarSaveOptions | A save options |
+
+### Exceptions {#exceptions-1}
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | *saveOptions* or *stream* is `null` |
+| NotSupportedException | the specified save options are not supported |
+| NotSupportedException | stream does not support writing |
+
+### See Also {#see-also-1}
+
+* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Save(string) {#save_3}
+
+Saves calendar object to the file with iCalendar format using te default save options
+
+```csharp
+public void Save(string filePath)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | A file path |
+
+### Exceptions {#exceptions-2}
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | *filePath* is `null` or `empty` |
+
+### See Also {#see-also-2}
+
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Save(string, AppointmentSaveFormat) {#save_4}
+
+Saves calendar object to the file with specified format using te default save options
+
+```csharp
+public void Save(string filePath, AppointmentSaveFormat saveFormat)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filePath | String | A file path |
+| saveFormat | AppointmentSaveFormat | A save format |
+
+### Exceptions {#exceptions-3}
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | *filePath* is `null` or `empty` |
+| NotSupportedException | The specified *saveFormat* is not supported |
+
+### See Also {#see-also-3}
+
+* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Save(Stream) {#save}
+
+Saves calendar object to the file with iCalendar format using te default save options
+
+```csharp
+public void Save(Stream stream)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | A stream to save to |
+
+### Exceptions {#exceptions-4}
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | *stream* is `null` |
+| NotSupportedException | stream does not support writing |
+
+### See Also {#see-also-4}
+
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Save(Stream, AppointmentSaveFormat) {#save_1}
+
+Saves calendar object to the stream with specified format using te default save options
+
+```csharp
+public void Save(Stream stream, AppointmentSaveFormat saveFormat)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | A stream to save to |
+| saveFormat | AppointmentSaveFormat | A save format |
+
+### Exceptions {#exceptions-5}
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | *stream* is `null` |
+| NotSupportedException | The specified *saveFormat* is not supported |
+| NotSupportedException | stream does not support writing |
+
+### See Also {#see-also-5}
+
+* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)

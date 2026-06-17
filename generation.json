@@ -1,0 +1,24 @@
+{
+  "authority": "https://reference.aspose.com/email/net/",
+  "generated_at": "2026-06-17T12:02:59+00:00",
+  "generator": "examples-rag-platform",
+  "platforms": {
+    "net": {
+      "content": "content/en/net",
+      "language": "en",
+      "manifest": "manifests/net.json",
+      "markdown_files": 9395,
+      "namespaces": 47,
+      "pages": 9395,
+      "partial_generated_files": 0,
+      "status": "completed",
+      "types_completed": 859,
+      "types_discovered": 859,
+      "types_failed": 0,
+      "types_selected": 859,
+      "types_skipped": 0
+    }
+  },
+  "product": "email",
+  "schema_version": 1
+}

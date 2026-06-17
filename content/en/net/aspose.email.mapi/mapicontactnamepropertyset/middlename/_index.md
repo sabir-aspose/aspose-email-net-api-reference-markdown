@@ -1,0 +1,23 @@
+---
+title: "MapiContactNamePropertySet.MiddleName"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiContactNamePropertySet property. Gets or sets the middle name of the contact"
+type: docs
+url: "/net/aspose.email.mapi/mapicontactnamepropertyset/middlename/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapicontactnamepropertyset/middlename/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:27:21+00:00"
+---
+## MapiContactNamePropertySet.MiddleName property {#mapicontactnamepropertysetmiddlename-property}
+
+Gets or sets the middle name of the contact
+
+```csharp
+public string MiddleName { get; set; }
+```
+
+### See Also {#see-also}
+
+* class [MapiContactNamePropertySet](../)
+* namespace [Aspose.Email.Mapi](../../mapicontactnamepropertyset/)
+* assembly [Aspose.Email](../../../)

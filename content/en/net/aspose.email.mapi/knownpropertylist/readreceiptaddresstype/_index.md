@@ -1,0 +1,24 @@
+---
+title: "KnownPropertyList.ReadReceiptAddressType"
+second_title: "Aspose.Email for .NET API Reference"
+description: "KnownPropertyList field. Contains the address type of the end user to whom a read receipt is directed. Area Transport Envelope Canonical name PidTagReadReceiptAddressType Alternate names ptagReadReceiptAddrType ReadReceiptAddrType"
+type: docs
+url: "/net/aspose.email.mapi/knownpropertylist/readreceiptaddresstype/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/knownpropertylist/readreceiptaddresstype/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T07:42:23+00:00"
+---
+## KnownPropertyList.ReadReceiptAddressType field {#knownpropertylistreadreceiptaddresstype-field}
+
+Contains the address type of the end user to whom a read receipt is directed. Area: Transport Envelope Canonical name: PidTagReadReceiptAddressType Alternate names: ptagReadReceiptAddrType, ReadReceiptAddrType
+
+```csharp
+public static readonly PidTagPropertyDescriptor ReadReceiptAddressType;
+```
+
+### See Also {#see-also}
+
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [KnownPropertyList](../)
+* namespace [Aspose.Email.Mapi](../../knownpropertylist/)
+* assembly [Aspose.Email](../../../)

@@ -1,0 +1,24 @@
+---
+title: "KnownPropertyList.ReceivedBySearchKey"
+second_title: "Aspose.Email for .NET API Reference"
+description: "KnownPropertyList field. Identifies an address book search key that contains a binarycomparable key that is used to identify correlated objects for a search. Area Address Properties Canonical name PidTagReceivedBySearchKey Alternate names PR_RECEIVED_BY_SEARCH_KEY"
+type: docs
+url: "/net/aspose.email.mapi/knownpropertylist/receivedbysearchkey/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/knownpropertylist/receivedbysearchkey/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T07:42:35+00:00"
+---
+## KnownPropertyList.ReceivedBySearchKey field {#knownpropertylistreceivedbysearchkey-field}
+
+Identifies an address book search key that contains a binary-comparable key that is used to identify correlated objects for a search. Area: Address Properties Canonical name: PidTagReceivedBySearchKey Alternate names: PR_RECEIVED_BY_SEARCH_KEY
+
+```csharp
+public static readonly PidTagPropertyDescriptor ReceivedBySearchKey;
+```
+
+### See Also {#see-also}
+
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [KnownPropertyList](../)
+* namespace [Aspose.Email.Mapi](../../knownpropertylist/)
+* assembly [Aspose.Email](../../../)

@@ -1,0 +1,21 @@
+---
+title: "MapiPropertyTag.PR_EMS_AB_DXA_IMP_SEQ"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiPropertyTag field."
+type: docs
+url: "/net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T07:58:37+00:00"
+---
+## MapiPropertyTag.PR_EMS_AB_DXA_IMP_SEQ field {#mapipropertytagpr_ems_ab_dxa_imp_seq-field}
+
+```csharp
+public static readonly long PR_EMS_AB_DXA_IMP_SEQ;
+```
+
+### See Also {#see-also}
+
+* class [MapiPropertyTag](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertytag/)
+* assembly [Aspose.Email](../../../)

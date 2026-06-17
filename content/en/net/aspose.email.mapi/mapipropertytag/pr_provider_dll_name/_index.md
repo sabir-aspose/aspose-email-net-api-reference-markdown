@@ -1,0 +1,21 @@
+---
+title: "MapiPropertyTag.PR_PROVIDER_DLL_NAME"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiPropertyTag field."
+type: docs
+url: "/net/aspose.email.mapi/mapipropertytag/pr_provider_dll_name/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapipropertytag/pr_provider_dll_name/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T08:19:24+00:00"
+---
+## MapiPropertyTag.PR_PROVIDER_DLL_NAME field {#mapipropertytagpr_provider_dll_name-field}
+
+```csharp
+public static readonly long PR_PROVIDER_DLL_NAME;
+```
+
+### See Also {#see-also}
+
+* class [MapiPropertyTag](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertytag/)
+* assembly [Aspose.Email](../../../)

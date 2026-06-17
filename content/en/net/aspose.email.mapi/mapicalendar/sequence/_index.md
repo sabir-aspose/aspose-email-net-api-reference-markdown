@@ -1,0 +1,23 @@
+---
+title: "MapiCalendar.Sequence"
+second_title: "Aspose.Email for .NET API Reference"
+description: "MapiCalendar property. Gets or sets the sequence number"
+type: docs
+url: "/net/aspose.email.mapi/mapicalendar/sequence/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.mapi/mapicalendar/sequence/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T06:24:53+00:00"
+---
+## MapiCalendar.Sequence property {#mapicalendarsequence-property}
+
+Gets or sets the sequence number
+
+```csharp
+public int Sequence { get; set; }
+```
+
+### See Also {#see-also}
+
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)

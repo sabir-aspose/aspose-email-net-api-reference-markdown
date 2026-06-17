@@ -1,0 +1,41 @@
+---
+title: "PersonalStorage.ChangeMessage"
+second_title: "Aspose.Email for .NET API Reference"
+description: "PersonalStorage method. Changes the message properties"
+type: docs
+url: "/net/aspose.email.storage.pst/personalstorage/changemessage/"
+source_url: "https://reference.aspose.com/email/net/aspose.email.storage.pst/personalstorage/changemessage/"
+generated_from: "online-reference"
+fetched_at: "2026-06-17T08:24:25+00:00"
+---
+## PersonalStorage.ChangeMessage method {#personalstoragechangemessage-method}
+
+Changes the message properties.
+
+```csharp
+public void ChangeMessage(string entryId, MapiPropertyCollection updatedProperties)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| entryId | String | The entry identifier of message. |
+| updatedProperties | MapiPropertyCollection | The updated properties. |
+
+### Exceptions {#exceptions}
+
+| exception | condition |
+| --- | --- |
+| NotImplementedException | The ANSI file version editing is not implemented. |
+| InvalidOperationException | The PST is open for reading only. or The entryId is incorrect. |
+| ArgumentNullException | entryIdCollection;The collection of entry ids cannot be null. or updatedProperties;The collection of properties cannot be null. |
+| InvalidOperationException | Thrown when attempting to modify a PST file that is open for reading only. |
+| NotImplementedException | Thrown when attempting to edit the ANSI file version. |
+| ArgumentNullException | Thrown when entry id is null. |
+| NotImplementedException | Thrown when property collection is null. |
+
+### See Also {#see-also}
+
+* class [MapiPropertyCollection](../../../aspose.email.mapi/mapipropertycollection/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
